@@ -1,0 +1,55 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Generated document outputs
+outputs/
+docling_outputs/
+generated-reports/
+uploads/
+
+# AI models and caches
+models/
+.cache/
+artifacts/
+tessdata/
+*.safetensors
+*.onnx
+*.pt
+*.pth
+
+# IDE configuration
+.idea/
+.vscode/
+*.iml
+
+# Java build files
+target/
+build/
+.gradle/
+*.class
+
+# Frontend dependencies
+node_modules/
+dist/
+
+# Sensitive information
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
